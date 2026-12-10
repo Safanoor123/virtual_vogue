@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>VIRTUAL VOGUE | AI Videos, UGC Ads and AI Films</title>
+<meta name="claude:search" content="Virtual Vogue is a website for AI-powered UGC videos, product ads, AI films and logo animation. Visitors see pricing in PKR and USD and send an order on WhatsApp. Black, yellow and white studio design.">
+<link rel="icon" href="favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head><body>
+<header><a class="logo" href="#home"><svg viewBox="0 0 64 44" aria-hidden="true"><path d="M0 2h14l10 27 9-27h9L28 43H17z" fill="#ffd10a"/><path d="M34 29l10-27h20L48 43h-8z" fill="#fff"/></svg><span>VIRTUAL<b>VOGUE</b></span></a><button id="menu" aria-label="Menu" aria-expanded="false">☰</button>
+<nav><a href="#home">Home</a><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#about">About Us</a><a href="#how">How It Works</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav>
+<a class="btn small" href="#order">Order Now</a></header>
+<section id="home" class="hero"><div>
+<h1>Your Vision. Our Creativity. <em>Infinite Possibilities.</em></h1>
+<p>We create stunning AI-powered UGC videos, product advertisements, product impression videos and cinematic AI films to bring your ideas to life.</p>
+<a class="btn" href="#order">Get Started ➜</a> <a class="btn ghost" href="#services">Explore Services ▶</a>
+<ul><li><i>⚡</i>Creative<br>Storytelling</li><li><i>✔</i>Professional<br>Quality</li><li><i>★</i>Affordable<br>Pricing</li></ul></div></section>
+<section id="services" class="services"><h2>Our Services</h2><p class="sub">Bring your ideas to life with our AI video solutions</p><div class="cards"><article class="card rv"><img src="assets/ugc.jpg" alt="AI UGC Videos"><div><h3>AI UGC Videos</h3><p>Realistic AI creator videos for brands and businesses.</p><a href="#order" data-s="AI UGC Videos" aria-label="Order AI UGC Videos">➜</a></div></article><article class="card rv"><img src="assets/ads.jpg" alt="Product Advertisements"><div><h3>Product Advertisements</h3><p>Professional AI-powered product commercials.</p><a href="#order" data-s="Product Advertisements" aria-label="Order Product Advertisements">➜</a></div></article><article class="card rv"><img src="assets/impression.jpg" alt="Product Impression Videos"><div><h3>Product Impression Videos</h3><p>Showcase product features with engaging visuals.</p><a href="#order" data-s="Product Impression Videos" aria-label="Order Product Impression Videos">➜</a></div></article><article class="card rv"><img src="assets/film.jpg" alt="AI Film Production"><div><h3>AI Film Production</h3><p>Cinematic AI films and stories.</p><a href="#order" data-s="AI Film Production" aria-label="Order AI Film Production">➜</a></div></article><article class="card rv"><img src="assets/logo.jpg" alt="Logo Animation"><div><h3>Logo Animation</h3><p>Creative animated logo introductions.</p><a href="#order" data-s="Logo Animation" aria-label="Order Logo Animation">➜</a></div></article></div></section>
+<section id="pricing" class="pricing"><div class="plans"><h2>Pricing Plans</h2><p class="sub">Transparent Pricing, No Hidden Charges</p>
+<div class="pgrid">
+<div class="plan rv"><h3>UGC Single Videos</h3><p>10 Seconds<b data-pkr="200"></b></p><p>30 Seconds<b data-pkr="400"></b></p><p>1 Minute<b data-pkr="800"></b></p></div>
+<div class="plan rv"><h3>AI Film Production</h3><p>10 Minutes<b data-pkr="15000"></b></p><p>20 Minutes<b data-pkr="30000"></b></p></div>
+<div class="plan rv"><h3>UGC Packages (per video)</h3><p>5 × 1 Minute<b data-pkr="750"></b></p><p>5 × 30 Seconds<b data-pkr="350"></b></p><p>5 × 10 Seconds<b data-pkr="150"></b></p></div>
+<div class="plan rv"><h3>Other Services</h3><p>Logo Animation<b data-pkr="200"></b></p><p>Urgent delivery<b data-pkr="200"></b></p></div></div></div>
+<img src="assets/reel.jpg" alt="Film reel and clapperboard. Professional quality videos"></section>
+<div class="mid"><img src="assets/about.jpg" alt="AI video editing studio">
+<section id="about"><h2>About Us</h2><h3>Turning Ideas Into Visual Stories</h3>
+<p>We specialize in creating high-quality AI-powered videos that help brands, businesses, and creators bring their ideas to life.</p>
+<p>From realistic UGC-style videos and product advertisements to cinematic AI films and creative product showcase videos, we transform your vision into engaging visual content.</p>
+<p><strong>Your Idea. Our Creativity. AI-Powered Results.</strong></p><a class="btn small" href="#order">Let’s Work Together ➜</a></section>
+<section id="how"><h2>How It Works</h2><ol><li><i>▶</i>1<br>Select Your Service</li><li><i>☰</i>2<br>Share Your Requirements</li><li><i>✔</i>3<br>Confirm Your Order</li><li><i>►</i>4<br>Receive Your AI Video</li></ol></section></div>
+<section id="order" class="order">
+<div class="intro"><h2>Place <em>Your Order</em></h2><p>Fill out the form with your requirements and get your AI video!</p><img src="assets/clapper.jpg" alt=""></div>
+<form id="form" novalidate>
+<fieldset><legend>Client Information</legend>
+<label>Full Name *<input name="Client Name" required autocomplete="name"></label>
+<label>Brand Name<input name="Brand Name"></label>
+<label>Email Address *<input name="Email" type="email" required autocomplete="email"></label>
+<label>WhatsApp Number *<input name="WhatsApp" type="tel" required pattern="\+?[0-9 \-]{7,18}" placeholder="+92 300 1234567"></label>
+<label>Country *<input name="Country" required list="countries"><datalist id="countries"><option>Pakistan<option>India<option>United Arab Emirates<option>Saudi Arabia<option>United Kingdom<option>United States<option>Canada<option>Australia</datalist></label></fieldset>
+<fieldset><legend>Service and Video</legend>
+<label>Select Service *<select name="Service" id="service" required><option value="">Select Service</option><option>AI UGC Videos</option><option>Product Advertisements</option><option>Product Impression Videos</option><option>AI Film Production</option><option>Logo Animation</option></select></label>
+<label data-for="video film">Duration *<select name="Duration" id="duration" required></select></label>
+<label>Number of Videos *<input name="Number of Videos" id="qty" type="number" min="1" max="100" value="1" required></label>
+<label data-for="video film">Character Type<select name="Character Type" id="ctype"><option>Female</option><option>Male</option><option>Faceless</option><option>Product Only</option></select></label>
+<label data-for="person">Character Age<input name="Character Age" placeholder="e.g. 25"></label>
+<label data-for="person">Dressing / Outfit<input name="Outfit"></label>
+<label data-for="person">Appearance<textarea name="Appearance"></textarea></label>
+<label data-for="person">Character Reference Images<input type="file" name="Character references" accept="image/*" multiple></label><div class="thumbs" data-for="person"></div></fieldset>
+<fieldset data-for="video"><legend>Product Information</legend>
+<label>Product Name *<input name="Product Name" required></label>
+<label>Product Price (USD/PKR)<input name="Product Price"></label>
+<label>Product Description<textarea name="Product Description"></textarea></label>
+<label>Product Images<input type="file" name="Product images" accept="image/*" multiple></label><div class="thumbs"></div></fieldset>
+<fieldset><legend>Additional Details</legend>
+<label data-for="video film">Voice<select name="Voice" id="voice"><option>Female Voice</option><option>Male Voice</option><option>No Voice</option></select></label>
+<label data-for="voice">Voice Language<input name="Voice Language" placeholder="e.g. Urdu, English"></label>
+<label>Video Format<select name="Video Format"><option>9:16</option><option>16:9</option><option>1:1</option></select></label>
+<label data-for="video film">Script Requirements<textarea name="Script" placeholder="Enter script…"></textarea></label>
+<label>Reference Video Link<input name="Reference Link" type="url" placeholder="https://"></label>
+<label>Additional Instructions<textarea name="Instructions"></textarea></label>
+<label>Required Delivery Date *<input name="Delivery Date" id="date" type="date" required></label>
+<label>Delivery<select name="Delivery" id="delivery"><option>Normal</option><option value="Urgent">Urgent (+Rs. 200)</option></select></label></fieldset>
+<aside><h3>Order Summary</h3><dl aria-live="polite"><dt>Service</dt><dd id="sS"></dd><dt>Duration</dt><dd id="sD"></dd><dt>Quantity</dt><dd id="sQ"></dd><dt>Rate each</dt><dd id="sR"></dd><dt>Urgent charge</dt><dd id="sU"></dd></dl>
+<p class="total">Total <b id="sT"></b><small id="sUsd"></small></p>
+<button class="btn" type="button" id="send">Submit Order on WhatsApp</button>
+<p class="note">Reference images are not sent automatically. Please attach them in the WhatsApp chat after your message.</p>
+<div id="msg" role="status"></div></aside></form></section>
+<section id="faq" class="faq"><h2>Frequently Asked Questions</h2>
+<details><summary>What can I order?</summary><p>AI UGC videos, product advertisements, product impression videos, AI films and logo animation.</p></details>
+<details><summary>How do package rates work?</summary><p>Order 5 or more UGC-style videos of the same length and the lower per-video package rate is applied automatically.</p></details>
+<details><summary>How do I send my reference images?</summary><p>After your order message opens in WhatsApp, attach the product and character images in the same chat and press send.</p></details>
+<details><summary>Can I get urgent delivery?</summary><p>Yes. Choose Urgent in the order form. It adds Rs. 200 to your order.</p></details>
+<details><summary>Which video formats are available?</summary><p>9:16, 16:9 and 1:1.</p></details>
+</section>
+<footer id="contact"><div><a class="logo" href="#home"><svg viewBox="0 0 64 44" aria-hidden="true"><path d="M0 2h14l10 27 9-27h9L28 43H17z" fill="#ffd10a"/><path d="M34 29l10-27h20L48 43h-8z" fill="#fff"/></svg><span>VIRTUAL<b>VOGUE</b></span></a><p>Virtual Vogue – Where Creativity Meets AI.</p></div>
+<div><h3>Quick Links</h3><a href="#home">Home</a><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#about">About Us</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></div>
+<div><h3>Our Services</h3><a href="#services">UGC Videos</a><a href="#services">Product Ads</a><a href="#services">Product Impression</a><a href="#services">AI Films</a><a href="#services">Logo Animation</a></div>
+<div><h3>Get In Touch</h3><a id="chat" target="_blank" rel="noopener">Chat on WhatsApp</a><a id="mail"> </a><p id="social"></p><small>© 2026 Virtual Vogue. All rights reserved.</small></div></footer>
+<script src="config.js"></script><script src="script.js"></script>
+</body></html>
